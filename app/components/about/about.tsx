@@ -33,7 +33,7 @@ const About = () => {
                 View Github
               </Button>
               <Button variant="outline" className="rounded-full" asChild>
-                <a href="/CV.pdf" download="LIM-TZY-ONG-CV.pdf">
+                <a href="/LIM-TZY-ONG-CV.pdf" download="LIM-TZY-ONG-CV.pdf">
                     <Download />
                     Download CV
                 </a>

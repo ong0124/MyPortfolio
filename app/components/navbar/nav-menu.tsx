@@ -44,7 +44,7 @@ export const NavMenu = ({ className, ...props }: NavigationMenuProps) => (
       <NavigationMenuItem>
         <NavigationMenuLink asChild
         className="focus:bg-transparent focus:text-foreground">
-          <Link href="/CV.pdf" download="LIM-TZY-ONG-CV.pdf">
+          <Link href="/LIM-TZY-ONG-CV.pdf" download="LIM-TZY-ONG-CV.pdf">
             Download CV
           </Link>
         </NavigationMenuLink>
