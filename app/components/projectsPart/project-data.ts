@@ -39,7 +39,7 @@ export const projects: Project[] = [
     title: "Pet Care Mobile App (Final Year Project)",
     description:
      "Android app (APK) for pet owners that brings pet supplies shopping, pet boarding and veterinary hospital services into one platform, integrated with Spring Boot REST APIs.",
-    image: "./mobileApp.png",
+    image: "./mobileAPP.png",
     technologies: ["Flutter", "Dart", "Spring Boot", "REST API"],
     githubUrl: "https://github.com/ong0124/flutterProject",
     isPrivate: false,
