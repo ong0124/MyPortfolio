@@ -27,7 +27,7 @@ const ProfileImage = ({
         }
       >
           <Image
-            src="/myCV.png"
+            src="./myCV.png"
             alt="Preview of my CV"
             fill
             sizes="(min-width: 768px) 256px, 192px"
@@ -44,7 +44,7 @@ const ProfileImage = ({
       <DialogContent className="max-w-3xl p-2 sm:max-w-3xl">
         <DialogTitle className="sr-only">CV preview</DialogTitle>
         <Image
-          src="/myCV.png"
+          src="./myCV.png"
           alt="CV preview"
           width={1200}
           height={1700}

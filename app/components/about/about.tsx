@@ -3,6 +3,7 @@ import { Button } from "@/app/components/ui/button";
 import { Download } from "lucide-react";
 import { GithubLogo } from "../icons";
 import CvImage from "./CvImage";
+import Link from "next/link";
 
 const About = () => {
   return (
@@ -33,10 +34,10 @@ const About = () => {
                 View Github
               </Button>
               <Button variant="outline" className="rounded-full" asChild>
-                <a href="/LIM-TZY-ONG-CV.pdf" download="LIM-TZY-ONG-CV.pdf">
-                    <Download />
-                    Download CV
-                </a>
+                <Link href="/LIM-TZY-ONG-CV.pdf" download="LIM-TZY-ONG-CV.pdf" prefetch={false}>
+                  <Download />
+                  Download CV
+                </Link>
               </Button>
             </div>
           </div>
