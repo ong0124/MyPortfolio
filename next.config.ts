@@ -4,17 +4,10 @@ const nextConfig: NextConfig = {
   /* config options here */
   output: "export",
   images: { unoptimized: true },
+  basePath: "/MyPortfolio",
   experimental: {
     agentFeedback: true,
   },
-  // turbopack: {
-  //   rules: {
-  //     "*.css": {
-  //       loaders: ["@tailwindcss/turbopack"],
-  //       as: "*.css",
-  //     },
-  //   },
-  // },
 };
 
 export default nextConfig;
